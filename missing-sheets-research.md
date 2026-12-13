@@ -1,4 +1,4 @@
-# Missing one-inch sheets: source leads
+# Sri Lanka 1:63k — missing sheets
 
 The 72-sheet catalogue currently has no scan for 16 Nilaveli, 17 Kudremalai, 20 Horowupotana, or 47 Kandy. The NLA Kandy and District scan is a separate map; it is not a replacement for sheet 47.
 

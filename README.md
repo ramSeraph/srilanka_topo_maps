@@ -1,4 +1,6 @@
-# Ceylon one-inch topographic maps
+# Sri Lanka 1:63k
+
+These topographic maps were printed at 1:63,360 (one inch to one mile). Across the 69 selected scans, 41 headings use *Ceylon* and 28 use *Sri Lanka*.
 
 The mosaic combines 68 standard survey sheets and the National Library of Australia’s *Kandy and District* tourist edition (printed 1949). The tourist map fills part of the Kandy gap. Standard sheets take priority wherever the scans overlap. [Open the map](https://ramseraph.github.io/srilanka_topo_maps/)
 
