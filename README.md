@@ -1,5 +1,7 @@
 # Ceylon one-inch topographic maps
 
-An interactive map of the available one-inch Ceylon survey sheets. The scan mosaic and sheet footprints are provisional: georeferencing is based on printed map controls in Kandawala (EPSG:5234), transformed to Web Mercator. The index was built from the scans. Four standard sheets (16, 17, 20, and 47) have no available scan in this collection; the separate Kandy and District map is not part of this mosaic.
+The mosaic combines 68 standard survey sheets and the National Library of Australia’s *Kandy and District* tourist edition (printed 1949). The tourist map fills part of the Kandy gap. Standard sheets take priority wherever the scans overlap. The viewer can also show the whole tourist map. [Open the map](https://ramseraph.github.io/srilanka_topo_maps/)
 
-The mosaic uses Stanford scans where available and National Library of Australia scans otherwise. Its PMTiles archive is made with `topo_map_processor` from the reviewed, half-resolution georeferenced rasters, through zoom 14. The display cutlines resolve the known overlaps between independent fits. Locations and joins remain subject to review.
+The map index shows one source footprint for each scan used. Four standard sheets are missing from the collection: 16 Nilaveli, 17 Kudremalai, 20 Horowupotana and 47 Kandy. The catalogue lists all 72 numbered sheets and the separate tourist edition. [Browse the catalogue](https://ramseraph.github.io/srilanka_topo_maps/catalogue/)
+
+The mosaic uses Stanford scans where available and National Library of Australia scans otherwise. Printed controls were fitted in Kandawala and the rasters warped to Web Mercator. The PMTiles archive uses `topo_map_processor` and the half-resolution scans through zoom 14. Placement and cutlines remain provisional.
