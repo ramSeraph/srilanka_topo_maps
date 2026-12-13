@@ -8,34 +8,32 @@
   <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
   <script src="https://unpkg.com/@india-boundary-corrector/maplibre-protocol/dist/index.global.js"></script>
   <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
     body { margin: 0; font: 14px system-ui, sans-serif; }
     #map { position: absolute; inset: 0; }
-    .controls { position: absolute; top: 10px; left: 10px; z-index: 1; background: white; border-radius: 5px; padding: 12px; box-shadow: 0 1px 8px #0004; max-width: min(320px, calc(100vw - 48px)); }
-    h1 { font-size: 16px; margin: 0 0 8px; }
-    p { margin: 6px 0; }
-    label { display: block; margin: 8px 0; }
-    #status { color: #9a3600; }
-    a { color: #145fa4; }
+    .controls { position: absolute; top: 10px; left: 10px; z-index: 1; display: flex; align-items: center; gap: 4px; padding: 10px; border-radius: 5px; background: white; box-shadow: 0 0 10px #0003; }
+    .controls button { padding: 5px 10px; background: #f0f0f0; border: 1px solid #ccc; border-radius: 3px; cursor: pointer; }
+    .controls button:hover { background: #e0e0e0; }
+    .controls button[aria-pressed="true"] { color: blue; }
+    #opacity { width: min(120px, 22vw); }
+    #status { position: absolute; top: 56px; left: 10px; margin: 0; padding: 7px; background: white; color: #9a3600; }
+    #status:empty { display: none; }
   </style>
 </head>
 <body>
 <div id="map"></div>
-<div class="controls">
-  <h1>Sri Lanka 1:63k</h1>
-  <p>68 standard sheets + Kandy and District</p>
-  <label>Basemap <select id="base"><option value="osm">OpenStreetMap</option><option value="satellite">Satellite</option></select></label>
-  <label>Map opacity <input id="opacity" type="range" min="0" max="1" step="0.05" value="1"></label>
-  <label><input id="globe" type="checkbox" checked> Globe</label>
-  <label><input id="terrain" type="checkbox" checked> Terrain</label>
-  <label><input id="index" type="checkbox"> Show sheet outlines</label>
-  <p id="status" role="status"></p>
-  <p><a href="./catalogue/">Browse mosaic sheets and previews</a></p>
-  <p><a href="https://github.com/ramSeraph/srilanka_topo_maps/releases">Downloads</a> · <a href="./index.geojson">Sheet index (GeoJSON)</a></p>
+<div class="controls" role="group" aria-label="Map controls">
+  <button id="globe" type="button" aria-pressed="true" aria-label="Globe" title="Globe"><i class="fa-solid fa-globe" aria-hidden="true"></i></button>
+  <button id="terrain" type="button" aria-pressed="true" aria-label="Terrain" title="Terrain"><i class="fa-solid fa-mountain" aria-hidden="true"></i></button>
+  <button id="index" type="button" aria-pressed="false" aria-label="Sheet outlines" title="Sheet outlines"><i class="fa-solid fa-vector-square" aria-hidden="true"></i></button>
+  <button id="base" type="button" aria-pressed="false" aria-label="Satellite imagery" title="Satellite imagery"><i class="fa-solid fa-satellite" aria-hidden="true"></i></button>
+  <input id="opacity" aria-label="Map opacity" title="Map opacity" type="range" min="0" max="1" step="0.05" value="1" disabled>
 </div>
+<p id="status" role="status"></p>
 <script>
   const customArchive = new URLSearchParams(location.search).get('pmtiles');
-  const archive = customArchive || new URL('./ceylon-one-inch-z14.pmtiles', location.href).href;
+  const tileJSON = 'https://indianopenmaps.com/srilanka/topo/63k/tiles.json';
   const protocol = new pmtiles.Protocol();
   maplibregl.addProtocol('pmtiles', protocol.tile);
   IndiaBoundaryCorrector.registerCorrectionProtocol(maplibregl);
@@ -51,47 +49,61 @@
     {id:'sheet-lines', type:'line', source:'sheets', layout:{visibility:'none'}, paint:{'line-color':'#9a1f1f','line-width':1.5}}
   ]}});
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
-  const globe = document.querySelector('#globe');
-  const terrain = document.querySelector('#terrain');
-  function setProjection() {
-    map.setProjection({type: globe.checked ? 'globe' : 'mercator'});
-  }
-  function setTerrain() {
-    map.setTerrain(terrain.checked ? {source:'mapterhorn', exaggeration:2} : null);
+  function bindToggle(id, update) {
+    const button = document.getElementById(id);
+    update(button.getAttribute('aria-pressed') === 'true');
+    button.addEventListener('click', () => {
+      const enabled = button.getAttribute('aria-pressed') !== 'true';
+      button.setAttribute('aria-pressed', String(enabled));
+      update(enabled);
+    });
   }
   map.once('style.load', () => {
-    setProjection();
-    setTerrain();
-    globe.addEventListener('change', setProjection);
-    terrain.addEventListener('change', setTerrain);
+    bindToggle('globe', on => map.setProjection({type: on ? 'globe' : 'mercator'}));
+    bindToggle('terrain', on => map.setTerrain(on ? {source:'mapterhorn', exaggeration:2} : null));
+    bindToggle('index', on => {
+      for (const id of ['sheet-fill','sheet-lines']) {
+        map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+      }
+    });
+    bindToggle('base', satellite => {
+      map.setLayoutProperty('osm', 'visibility', satellite ? 'none' : 'visible');
+      map.setLayoutProperty('satellite', 'visibility', satellite ? 'visible' : 'none');
+    });
   });
-  const opacity = document.querySelector('#opacity');
-  opacity.disabled = true;
+  const opacity = document.getElementById('opacity');
   map.once('load', async () => {
     try {
-      const reader = new pmtiles.PMTiles(archive);
-      await reader.getHeader();
-      protocol.add(reader);
-      map.addSource('scans', {type:'raster', url:'pmtiles://' + archive, tileSize:256,
+      let source;
+      if (customArchive) {
+        const reader = new pmtiles.PMTiles(customArchive);
+        await reader.getHeader();
+        protocol.add(reader);
+        source = {url:'pmtiles://' + customArchive};
+      } else {
+        const response = await fetch(tileJSON);
+        if (!response.ok) throw new Error('TileJSON returned ' + response.status);
+        const {tiles, bounds, minzoom, maxzoom} = await response.json();
+        source = {tiles, bounds, minzoom, maxzoom};
+      }
+      map.addSource('scans', {type:'raster', tileSize:256, ...source,
         attribution:'Scans: Stanford University Libraries and National Library of Australia'});
       map.addLayer({id:'scans', type:'raster', source:'scans', paint:{'raster-opacity':Number(opacity.value)}}, 'sheet-fill');
       opacity.disabled = false;
     } catch (error) {
-      document.querySelector('#status').textContent = 'The map archive is unavailable. Select a sheet outline to see its editions.';
-      document.querySelector('#index').checked = true;
-      document.querySelector('#index').dispatchEvent(new Event('change'));
+      document.getElementById('status').textContent = 'The map archive is unavailable. Select an outline for sheet details.';
+      const index = document.getElementById('index');
+      if (index.getAttribute('aria-pressed') === 'false') index.click();
     }
   });
-  opacity.addEventListener('input', e => map.setPaintProperty('scans','raster-opacity',Number(e.target.value)));
-  document.querySelector('#base').addEventListener('change', e => { for (const id of ['osm','satellite']) map.setLayoutProperty(id,'visibility',id === e.target.value ? 'visible' : 'none'); });
-  document.querySelector('#index').addEventListener('change', e => { for (const id of ['sheet-fill','sheet-lines']) map.setLayoutProperty(id,'visibility',e.target.checked ? 'visible' : 'none'); });
+  opacity.addEventListener('input', () => map.setPaintProperty('scans','raster-opacity',Number(opacity.value)));
   map.on('click','sheet-fill', e => {
     const links = document.createElement('div');
     for (const feature of e.features) {
       const sheet = feature.properties;
       const link = document.createElement('a');
       link.style.display = 'block';
-      link.href = './catalogue/#sheet-' + sheet.sheet_id;
+      link.href = sheet.source_url;
       link.textContent = [typeof sheet.sheet_id === 'number' ? sheet.sheet_id : '', sheet.sheet_name, sheet.year, sheet.source].filter(Boolean).join(' · ');
       links.append(link);
     }

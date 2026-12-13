@@ -18,14 +18,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Include map archive if released
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          releases=$(gh api repos/"$GITHUB_REPOSITORY"/releases --jq '.[].tag_name')
-          if grep -Fxq ceylon-one-inch-v1 <<< "$releases"; then
-            gh release download ceylon-one-inch-v1 --pattern 'ceylon-one-inch-z14.pmtiles' --dir docs
-          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
