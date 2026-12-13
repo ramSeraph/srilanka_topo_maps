@@ -55,7 +55,7 @@ corners = [[460,446],[8602,450],[8602,5735],[460,5739]]
 ground = basis(corners) @ coeff
 ring = [list(to_wgs.transform(*p)) for p in ground]
 ring.append(ring[0])
-feature = {'type':'Feature','properties':{'sheet_id':'kandy-district','sheet_name':'Kandy and District','source':'NLA','edition':'Second edition 1948, printed 1949','source_url':'https://nla.gov.au/nla.obj-375021402/view','status':'provisional','method':'Bilinear fit to printed Kandawala graticule bands','limitations':'Tourist edition with its own footprint. Check interior alignment independently.'},'geometry':{'type':'Polygon','coordinates':[ring]}}
+feature = {'type':'Feature','properties':{'sheet_id':'kandy-district','sheet_name':'Kandy and District','source':'NLA','edition':'Second edition 1948, printed 1949','year':1949,'source_url':'https://nla.gov.au/nla.obj-375021402/view','status':'provisional','method':'Bilinear fit to printed Kandawala graticule bands','limitations':'Tourist edition with its own footprint. Check interior alignment independently.'},'geometry':{'type':'Polygon','coordinates':[ring]}}
 (work/'footprint.geojson').write_text(json.dumps(feature,indent=2)+'\n')
 report = {'controls':len(points),'holdout_marks':int(holdout.sum()),'holdout_axis_rms_m':float(np.sqrt(np.mean(held_errors**2))),'holdout_axis_max_m':float(max(abs(held_errors))),'frame_pixels':corners}
 (work/'fit.json').write_text(json.dumps(report,indent=2)+'\n')
