@@ -6,6 +6,7 @@
   <title>Sri Lanka 1:63k</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
   <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/@india-boundary-corrector/maplibre-protocol/dist/index.global.js"></script>
   <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
   <style>
     body { margin: 0; font: 14px system-ui, sans-serif; }
@@ -24,10 +25,12 @@
   <h1>Sri Lanka 1:63k</h1>
   <p>68 standard sheets + Kandy and District</p>
   <label>Basemap <select id="base"><option value="osm">OpenStreetMap</option><option value="satellite">Satellite</option></select></label>
-  <label>Map opacity <input id="opacity" type="range" min="0" max="1" step="0.05" value="0.85"></label>
+  <label>Map opacity <input id="opacity" type="range" min="0" max="1" step="0.05" value="1"></label>
+  <label><input id="globe" type="checkbox" checked> Globe</label>
+  <label><input id="terrain" type="checkbox" checked> Terrain</label>
   <label><input id="index" type="checkbox"> Show sheet outlines</label>
   <p id="status" role="status"></p>
-  <p><a href="./catalogue/">Browse editions and previews by sheet</a></p>
+  <p><a href="./catalogue/">Browse mosaic sheets and previews</a></p>
   <p><a href="https://github.com/ramSeraph/srilanka_topo_maps/releases">Downloads</a> · <a href="./index.geojson">Sheet index (GeoJSON)</a></p>
 </div>
 <script>
@@ -35,8 +38,10 @@
   const archive = customArchive || new URL('./ceylon-one-inch-z14.pmtiles', location.href).href;
   const protocol = new pmtiles.Protocol();
   maplibregl.addProtocol('pmtiles', protocol.tile);
+  IndiaBoundaryCorrector.registerCorrectionProtocol(maplibregl);
   const map = new maplibregl.Map({container:'map', center:[80.7,7.9], zoom:7, hash:true, style:{version:8, sources:{
-    osm:{type:'raster', tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize:256, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
+    osm:{type:'raster', tiles:['ibc://https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize:256, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
+    mapterhorn:{type:'raster-dem', url:'https://tiles.mapterhorn.com/tilejson.json', tileSize:512, encoding:'terrarium'},
     satellite:{type:'raster', tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'], tileSize:256, attribution:'Tiles © Esri and contributors'},
     sheets:{type:'geojson', data:'./index.geojson'}
   }, layers:[
@@ -46,6 +51,20 @@
     {id:'sheet-lines', type:'line', source:'sheets', layout:{visibility:'none'}, paint:{'line-color':'#9a1f1f','line-width':1.5}}
   ]}});
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
+  const globe = document.querySelector('#globe');
+  const terrain = document.querySelector('#terrain');
+  function setProjection() {
+    map.setProjection({type: globe.checked ? 'globe' : 'mercator'});
+  }
+  function setTerrain() {
+    map.setTerrain(terrain.checked ? {source:'mapterhorn', exaggeration:2} : null);
+  }
+  map.once('style.load', () => {
+    setProjection();
+    setTerrain();
+    globe.addEventListener('change', setProjection);
+    terrain.addEventListener('change', setTerrain);
+  });
   const opacity = document.querySelector('#opacity');
   opacity.disabled = true;
   map.once('load', async () => {
