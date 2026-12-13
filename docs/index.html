@@ -26,7 +26,6 @@
   <label>Basemap <select id="base"><option value="osm">OpenStreetMap</option><option value="satellite">Satellite</option></select></label>
   <label>Map opacity <input id="opacity" type="range" min="0" max="1" step="0.05" value="0.85"></label>
   <label><input id="index" type="checkbox"> Show sheet outlines</label>
-  <label><input id="district" type="checkbox" disabled> View full Kandy and District tourist map</label>
   <p id="status" role="status"></p>
   <p><a href="./catalogue/">Browse editions and previews by sheet</a></p>
   <p><a href="https://github.com/ramSeraph/srilanka_topo_maps/releases">Downloads</a> · <a href="./index.geojson">Sheet index (GeoJSON)</a></p>
@@ -44,50 +43,27 @@
     {id:'osm', type:'raster', source:'osm'},
     {id:'satellite', type:'raster', source:'satellite', layout:{visibility:'none'}},
     {id:'sheet-fill', type:'fill', source:'sheets', layout:{visibility:'none'}, paint:{'fill-color':'#b42222','fill-opacity':0.12}},
-    {id:'sheet-lines', type:'line', source:'sheets', layout:{visibility:'none'}, paint:{'line-color':['case',['==',['get','sheet_id'],'kandy-district'],'#1558a0','#9a1f1f'],'line-width':1.5}}
+    {id:'sheet-lines', type:'line', source:'sheets', layout:{visibility:'none'}, paint:{'line-color':'#9a1f1f','line-width':1.5}}
   ]}});
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
   const opacity = document.querySelector('#opacity');
-  const district = document.querySelector('#district');
   opacity.disabled = true;
-  async function addArchive(id, url, attribution, visible) {
-    const reader = new pmtiles.PMTiles(url);
-    await reader.getHeader();
-    protocol.add(reader);
-    map.addSource(id, {type:'raster', url:'pmtiles://' + url, tileSize:256, attribution});
-    map.addLayer({id, type:'raster', source:id, layout:{visibility:visible ? 'visible' : 'none'},
-      paint:{'raster-opacity':Number(opacity.value)}}, 'sheet-fill');
-    opacity.disabled = false;
-  }
   map.once('load', async () => {
     try {
-      await addArchive('scans', archive, 'Scans: Stanford University Libraries and National Library of Australia', true);
+      const reader = new pmtiles.PMTiles(archive);
+      await reader.getHeader();
+      protocol.add(reader);
+      map.addSource('scans', {type:'raster', url:'pmtiles://' + archive, tileSize:256,
+        attribution:'Scans: Stanford University Libraries and National Library of Australia'});
+      map.addLayer({id:'scans', type:'raster', source:'scans', paint:{'raster-opacity':Number(opacity.value)}}, 'sheet-fill');
+      opacity.disabled = false;
     } catch (error) {
       document.querySelector('#status').textContent = 'The map archive is unavailable. Select a sheet outline to see its editions.';
       document.querySelector('#index').checked = true;
       document.querySelector('#index').dispatchEvent(new Event('change'));
     }
-    try {
-      const url = new URL('./kandy-district-z14.pmtiles', location.href).href;
-      await addArchive('tourist', url, 'Kandy and District, National Library of Australia', false);
-      district.disabled = false;
-      if (new URLSearchParams(location.search).get('sheet') === 'kandy-district') {
-        district.checked = true;
-        district.dispatchEvent(new Event('change'));
-      }
-    } catch {
-      district.title = 'The separate tourist map archive is unavailable.';
-    }
   });
-  opacity.addEventListener('input', e => {
-    for (const id of ['scans', 'tourist']) {
-      if (map.getLayer(id)) map.setPaintProperty(id, 'raster-opacity', Number(e.target.value));
-    }
-  });
-  district.addEventListener('change', () => {
-    map.setLayoutProperty('tourist','visibility',district.checked ? 'visible' : 'none');
-    if (district.checked) map.fitBounds([[80.4779,7.1509],[80.8745,7.4076]], {padding:50});
-  });
+  opacity.addEventListener('input', e => map.setPaintProperty('scans','raster-opacity',Number(e.target.value)));
   document.querySelector('#base').addEventListener('change', e => { for (const id of ['osm','satellite']) map.setLayoutProperty(id,'visibility',id === e.target.value ? 'visible' : 'none'); });
   document.querySelector('#index').addEventListener('change', e => { for (const id of ['sheet-fill','sheet-lines']) map.setLayoutProperty(id,'visibility',e.target.checked ? 'visible' : 'none'); });
   map.on('click','sheet-fill', e => {
@@ -97,7 +73,7 @@
       const link = document.createElement('a');
       link.style.display = 'block';
       link.href = './catalogue/#sheet-' + sheet.sheet_id;
-      link.textContent = sheet.sheet_id === 'kandy-district' ? 'Kandy and District · NLA tourist edition' : `${sheet.sheet_id} · ${sheet.sheet_name} — ${sheet.source}`;
+      link.textContent = [typeof sheet.sheet_id === 'number' ? sheet.sheet_id : '', sheet.sheet_name, sheet.source].filter(Boolean).join(' · ');
       links.append(link);
     }
     new maplibregl.Popup().setLngLat(e.lngLat).setDOMContent(links).addTo(map);
