@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ceylon one-inch topographic maps</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+  <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/pmtiles@4.3.0/dist/pmtiles.js"></script>
+  <style>
+    body { margin: 0; font: 14px system-ui, sans-serif; }
+    #map { position: absolute; inset: 0; }
+    .controls { position: absolute; top: 10px; left: 10px; z-index: 1; background: white; border-radius: 5px; padding: 12px; box-shadow: 0 1px 8px #0004; max-width: min(320px, calc(100vw - 48px)); }
+    h1 { font-size: 16px; margin: 0 0 8px; }
+    p { margin: 6px 0; }
+    label { display: block; margin: 8px 0; }
+    #status { color: #9a3600; }
+    a { color: #145fa4; }
+  </style>
+</head>
+<body>
+<div id="map"></div>
+<div class="controls">
+  <h1>Ceylon one-inch topographic maps</h1>
+  <p>68 available sheets · provisional georeferencing</p>
+  <label>Basemap <select id="base"><option value="osm">OpenStreetMap</option><option value="satellite">Satellite</option></select></label>
+  <label>Map opacity <input id="opacity" type="range" min="0" max="1" step="0.05" value="0.85"></label>
+  <label><input id="index" type="checkbox"> Show sheet outlines</label>
+  <p id="status" role="status"></p>
+  <p><a href="https://github.com/ramSeraph/srilanka_topo_maps">Source and downloads</a></p>
+</div>
+<script>
+  const archive = new URLSearchParams(location.search).get('pmtiles') || 'https://github.com/ramSeraph/srilanka_topo_maps/releases/download/ceylon-one-inch-v1/ceylon-one-inch-z14.pmtiles';
+  maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+  const map = new maplibregl.Map({container:'map', center:[80.7,7.9], zoom:7, hash:true, style:{version:8, sources:{
+    osm:{type:'raster', tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize:256, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
+    satellite:{type:'raster', tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'], tileSize:256, attribution:'Tiles © Esri and contributors'},
+    scans:{type:'raster', url:'pmtiles://' + archive, tileSize:256, attribution:'Scans: Stanford University Libraries and National Library of Australia'},
+    sheets:{type:'geojson', data:'./index.geojson'}
+  }, layers:[
+    {id:'osm', type:'raster', source:'osm'},
+    {id:'satellite', type:'raster', source:'satellite', layout:{visibility:'none'}},
+    {id:'scans', type:'raster', source:'scans', paint:{'raster-opacity':0.85}},
+    {id:'sheet-fill', type:'fill', source:'sheets', layout:{visibility:'none'}, paint:{'fill-color':'#b42222','fill-opacity':0.12}},
+    {id:'sheet-lines', type:'line', source:'sheets', layout:{visibility:'none'}, paint:{'line-color':'#9a1f1f','line-width':1.5}}
+  ]}});
+  map.addControl(new maplibregl.NavigationControl(), 'top-right');
+  document.querySelector('#opacity').addEventListener('input', e => map.setPaintProperty('scans','raster-opacity',Number(e.target.value)));
+  document.querySelector('#base').addEventListener('change', e => { for (const id of ['osm','satellite']) map.setLayoutProperty(id,'visibility',id === e.target.value ? 'visible' : 'none'); });
+  document.querySelector('#index').addEventListener('change', e => { for (const id of ['sheet-fill','sheet-lines']) map.setLayoutProperty(id,'visibility',e.target.checked ? 'visible' : 'none'); });
+  map.on('click','sheet-fill', e => { const p=e.features[0].properties; new maplibregl.Popup().setLngLat(e.lngLat).setText(`${p.sheet_id} · ${p.sheet_name} — ${p.source || p.status}`).addTo(map); });
+  map.on('error', e => { if (String(e.error || '').includes('pmtiles') || String(e.error || '').includes('fetch')) document.querySelector('#status').textContent = 'Map archive could not be loaded. The index and basemap remain available.'; });
+</script>
+</body>
+</html>
