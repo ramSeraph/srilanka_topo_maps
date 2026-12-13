@@ -71,6 +71,10 @@
       const url = new URL('./kandy-district-z14.pmtiles', location.href).href;
       await addArchive('tourist', url, 'Kandy and District, National Library of Australia', false);
       district.disabled = false;
+      if (new URLSearchParams(location.search).get('sheet') === 'kandy-district') {
+        district.checked = true;
+        district.dispatchEvent(new Event('change'));
+      }
     } catch {
       district.title = 'The separate tourist map archive is unavailable.';
     }
