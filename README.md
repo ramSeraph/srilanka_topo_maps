@@ -6,4 +6,6 @@ The mosaic combines 68 standard survey sheets and the National Library of Austra
 
 The map index shows one source footprint for each scan used. Four standard sheets are missing from the collection: 16 Nilaveli, 17 Kudremalai, 20 Horowupotana and 47 Kandy. The catalogue lists all 72 numbered sheets and the separate tourist edition. [Browse the catalogue](https://ramseraph.github.io/srilanka_topo_maps/catalogue/)
 
+Each footprint records the selected copy’s year as an integer in `year`. For a reprint this is the printing year. The `edition` field preserves the source description, including earlier revision or edition dates where known. [Sheet index](docs/index.geojson) · [Bounds](docs/bounds.geojson)
+
 The mosaic uses Stanford scans where available and National Library of Australia scans otherwise. Printed controls were fitted in Kandawala and the rasters warped to Web Mercator. The PMTiles archive uses `topo_map_processor` and the half-resolution scans through zoom 14. Placement and cutlines remain provisional.

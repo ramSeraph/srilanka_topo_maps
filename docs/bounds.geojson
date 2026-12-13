@@ -1,0 +1,2836 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ceylon one-inch mosaic inputs",
+  "description": "Provisional source scan footprints in mosaic stacking order, from bottom to top.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "kandy-district",
+        "sheet_name": "Kandy and District",
+        "source": "NLA",
+        "edition": "Second edition 1948, printed 1949",
+        "source_url": "https://nla.gov.au/nla.obj-375021402/view",
+        "status": "provisional",
+        "method": "Bilinear fit to printed Kandawala graticule bands",
+        "limitations": "Tourist edition with its own footprint. Check interior alignment independently.",
+        "year": 1949
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.47797978945074,
+              7.407501014581397
+            ],
+            [
+              80.87443525923824,
+              7.407470725796627
+            ],
+            [
+              80.87431371303201,
+              7.150913905719237
+            ],
+            [
+              80.47830804809875,
+              7.1510072790558326
+            ],
+            [
+              80.47797978945074,
+              7.407501014581397
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 4,
+        "sheet_name": "POONERYN",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yd245wf2303%2Fyd245wf2303_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9206024997522,
+              9.63115476755566
+            ],
+            [
+              80.3195133773286,
+              9.63198678274936
+            ],
+            [
+              80.3200482589705,
+              9.37565558824915
+            ],
+            [
+              79.921205695495,
+              9.37489239238054
+            ],
+            [
+              79.9206024997522,
+              9.63115476755566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 6,
+        "sheet_name": "TUNUKKAI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/cw616rm6060%2Fcw616rm6060_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.921205695495,
+              9.37489239238054
+            ],
+            [
+              80.3200482589705,
+              9.37565558824915
+            ],
+            [
+              80.3203088511931,
+              9.11960022448687
+            ],
+            [
+              79.9219439731462,
+              9.11929061084846
+            ],
+            [
+              79.921205695495,
+              9.37489239238054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 7,
+        "sheet_name": "IRANAMADO",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pv041sc9973%2Fpv041sc9973_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3200482589705,
+              9.37565558824915
+            ],
+            [
+              80.7187954401597,
+              9.37615775803752
+            ],
+            [
+              80.7183104540773,
+              9.12046155806141
+            ],
+            [
+              80.3203088511931,
+              9.11960022448687
+            ],
+            [
+              80.3200482589705,
+              9.37565558824915
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 9,
+        "sheet_name": "TALAIMANNAR",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/sx785ck8371%2Fsx785ck8371_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.5239000967173,
+              9.11770478933837
+            ],
+            [
+              79.9219439731462,
+              9.11929061084846
+            ],
+            [
+              79.9225576468875,
+              8.86301105282229
+            ],
+            [
+              79.5245504721839,
+              8.86184693465033
+            ],
+            [
+              79.5239000967173,
+              9.11770478933837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 10,
+        "sheet_name": "MANTAI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pw567zk8972%2Fpw567zk8972_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9219439731462,
+              9.11929061084846
+            ],
+            [
+              80.3203088511931,
+              9.11960022448687
+            ],
+            [
+              80.3206998083971,
+              8.86380400977156
+            ],
+            [
+              79.9225576468875,
+              8.86301105282229
+            ],
+            [
+              79.9219439731462,
+              9.11929061084846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 11,
+        "sheet_name": "PULIYANKULAM",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pj997nv1139%2Fpj997nv1139_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3203088511931,
+              9.11960022448687
+            ],
+            [
+              80.7183104540773,
+              9.12046155806141
+            ],
+            [
+              80.7186657736183,
+              8.86390699880913
+            ],
+            [
+              80.3206998083971,
+              8.86380400977156
+            ],
+            [
+              80.3203088511931,
+              9.11960022448687
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 12,
+        "sheet_name": "KOKKILAI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yj977fd7401%2Fyj977fd7401_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7183104540773,
+              9.12046155806141
+            ],
+            [
+              81.1172965337445,
+              9.12029942140031
+            ],
+            [
+              81.1163863167021,
+              8.86365208558563
+            ],
+            [
+              80.7186657736183,
+              8.86390699880913
+            ],
+            [
+              80.7183104540773,
+              9.12046155806141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 13,
+        "sheet_name": "MURUNKAN",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nn538rm2385%2Fnn538rm2385_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9225576468875,
+              8.86301105282229
+            ],
+            [
+              80.3206998083971,
+              8.86380400977156
+            ],
+            [
+              80.3208629926361,
+              8.60767894809438
+            ],
+            [
+              79.9233740514332,
+              8.60681640330579
+            ],
+            [
+              79.9225576468875,
+              8.86301105282229
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 14,
+        "sheet_name": "VAVUNIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/vm349rx1890%2Fvm349rx1890_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3206998083971,
+              8.86380400977156
+            ],
+            [
+              80.7186657736183,
+              8.86390699880913
+            ],
+            [
+              80.7183813092831,
+              8.60790688054194
+            ],
+            [
+              80.3208629926361,
+              8.60767894809438
+            ],
+            [
+              80.3206998083971,
+              8.86380400977156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 18,
+        "sheet_name": "MARICHCHUKKADDI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mz540xf7863%2Fmz540xf7863_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9233740514332,
+              8.60681640330579
+            ],
+            [
+              80.3208629926361,
+              8.60767894809438
+            ],
+            [
+              80.3213840961026,
+              8.35139430837326
+            ],
+            [
+              79.9237715405125,
+              8.35069806869019
+            ],
+            [
+              79.9233740514332,
+              8.60681640330579
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 19,
+        "sheet_name": "MEDAWACHCHIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xh646xq1754%2Fxh646xq1754_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3208629926361,
+              8.60767894809438
+            ],
+            [
+              80.7183813092831,
+              8.60790688054194
+            ],
+            [
+              80.7185188225164,
+              8.35219922722132
+            ],
+            [
+              80.3213840961026,
+              8.35139430837326
+            ],
+            [
+              80.3208629926361,
+              8.60767894809438
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 23,
+        "sheet_name": "KALA-OYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nn642cn4054%2Fnn642cn4054_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9237715405125,
+              8.35069806869019
+            ],
+            [
+              80.3213840961026,
+              8.35139430837326
+            ],
+            [
+              80.3209698901939,
+              8.09558018384226
+            ],
+            [
+              79.9245643357504,
+              8.09465371127745
+            ],
+            [
+              79.9237715405125,
+              8.35069806869019
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 25,
+        "sheet_name": "KAUDULLA (GALOYA)",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/wf914cn2728%2Fwf914cn2728_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7185188225164,
+              8.35219922722132
+            ],
+            [
+              81.1158395131642,
+              8.35198066786456
+            ],
+            [
+              81.1158492389529,
+              8.09534071789966
+            ],
+            [
+              80.7187815400547,
+              8.0954522088481
+            ],
+            [
+              80.7185188225164,
+              8.35219922722132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 29,
+        "sheet_name": "DAMBULLA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1977",
+        "year": 1977,
+        "source_url": "https://stacks.stanford.edu/image/iiif/hs465fz2865%2Fhs465fz2865_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3209698901939,
+              8.09558018384226
+            ],
+            [
+              80.7187815400547,
+              8.0954522088481
+            ],
+            [
+              80.7182113106405,
+              7.83935734156519
+            ],
+            [
+              80.3213424553533,
+              7.83919208245127
+            ],
+            [
+              80.3209698901939,
+              8.09558018384226
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 34,
+        "sheet_name": "WARIYAPOLA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nf671kh0818%2Fnf671kh0818_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9242083753148,
+              7.83858397550084
+            ],
+            [
+              80.3213424553533,
+              7.83919208245127
+            ],
+            [
+              80.3222593451528,
+              7.58275382686125
+            ],
+            [
+              79.9250176937504,
+              7.58219438697916
+            ],
+            [
+              79.9242083753148,
+              7.83858397550084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 35,
+        "sheet_name": "NALANDA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1975",
+        "year": 1975,
+        "source_url": "https://stacks.stanford.edu/image/iiif/dk557pt9233%2Fdk557pt9233_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3213424553533,
+              7.83919208245127
+            ],
+            [
+              80.7182113106405,
+              7.83935734156519
+            ],
+            [
+              80.7185153944459,
+              7.58310723139224
+            ],
+            [
+              80.3222593451528,
+              7.58275382686125
+            ],
+            [
+              80.3213424553533,
+              7.83919208245127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 37,
+        "sheet_name": "RUKAM",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pd852yx8252%2Fpd852yx8252_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1154320288266,
+              7.83907931355405
+            ],
+            [
+              81.5127905796764,
+              7.83874094425739
+            ],
+            [
+              81.5119331099194,
+              7.58254376306389
+            ],
+            [
+              81.1156044250645,
+              7.58286226634219
+            ],
+            [
+              81.1154320288266,
+              7.83907931355405
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 40,
+        "sheet_name": "DANDAGAMUWA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kj489nz7768%2Fkj489nz7768_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9250176937504,
+              7.58219438697916
+            ],
+            [
+              80.3222593451528,
+              7.58275382686125
+            ],
+            [
+              80.3223027871132,
+              7.32721093143655
+            ],
+            [
+              79.925560118392,
+              7.32623414648084
+            ],
+            [
+              79.9250176937504,
+              7.58219438697916
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 43,
+        "sheet_name": "MAHA OYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1978",
+        "year": 1978,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zt779yc3527%2Fzt779yc3527_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1156044250645,
+              7.58286226634219
+            ],
+            [
+              81.5119331099194,
+              7.58254376306389
+            ],
+            [
+              81.5117960862472,
+              7.32681733291159
+            ],
+            [
+              81.115083798306,
+              7.32660541837636
+            ],
+            [
+              81.1156044250645,
+              7.58286226634219
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 62,
+        "sheet_name": "ALUTGAMA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1976",
+        "year": 1976,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yp210sg3749%2Fyp210sg3749_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9266426569532,
+              6.55859124036952
+            ],
+            [
+              80.3230781999787,
+              6.55902980874632
+            ],
+            [
+              80.323170016592,
+              6.30231641842696
+            ],
+            [
+              79.9277553856198,
+              6.30172683468855
+            ],
+            [
+              79.9266426569532,
+              6.55859124036952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 67,
+        "sheet_name": "AMBALANGODA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yn872vs4149%2Fyn872vs4149_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9277553856198,
+              6.30172683468855
+            ],
+            [
+              80.323170016592,
+              6.30231641842696
+            ],
+            [
+              80.3244390072682,
+              6.04589821298141
+            ],
+            [
+              79.9274444186677,
+              6.04559232500355
+            ],
+            [
+              79.9277553856198,
+              6.30172683468855
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 3,
+        "sheet_name": "DEFLT",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tk392pm0152%2Ftk392pm0152_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.521734482499,
+              9.62986181086252
+            ],
+            [
+              79.9206024997522,
+              9.63115476755566
+            ],
+            [
+              79.921205695495,
+              9.37489239238054
+            ],
+            [
+              79.5218711836021,
+              9.37375573572304
+            ],
+            [
+              79.521734482499,
+              9.62986181086252
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 5,
+        "sheet_name": "ELEPHANT PASS",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fd967gs8249%2Ffd967gs8249_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3195133773286,
+              9.63198678274936
+            ],
+            [
+              80.7184471163214,
+              9.63235766423317
+            ],
+            [
+              80.7187954401597,
+              9.37615775803752
+            ],
+            [
+              80.3200482589705,
+              9.37565558824915
+            ],
+            [
+              80.3195133773286,
+              9.63198678274936
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 22,
+        "sheet_name": "KALPITIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ym489jg7736%2Fym489jg7736_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.5263029238857,
+              8.34998962709282
+            ],
+            [
+              79.9237715405125,
+              8.35069806869019
+            ],
+            [
+              79.9245643357504,
+              8.09465371127745
+            ],
+            [
+              79.5264076721943,
+              8.09326835432575
+            ],
+            [
+              79.5263029238857,
+              8.34998962709282
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 28,
+        "sheet_name": "GALGAMUWA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qw852bh2137%2Fqw852bh2137_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9245643357504,
+              8.09465371127745
+            ],
+            [
+              80.3209698901939,
+              8.09558018384226
+            ],
+            [
+              80.3213424553533,
+              7.83919208245127
+            ],
+            [
+              79.9242083753148,
+              7.83858397550084
+            ],
+            [
+              79.9245643357504,
+              8.09465371127745
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 26,
+        "sheet_name": "KATHIRAVELI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zk233rn9906%2Fzk233rn9906_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1158395131642,
+              8.35198066786456
+            ],
+            [
+              81.5136702963381,
+              8.35201647736369
+            ],
+            [
+              81.5127392134645,
+              8.09439819953189
+            ],
+            [
+              81.1158492389529,
+              8.09534071789966
+            ],
+            [
+              81.1158395131642,
+              8.35198066786456
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 30,
+        "sheet_name": "POLONNARUWAS",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1976",
+        "year": 1976,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rb966vq4462%2Frb966vq4462_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7187815400547,
+              8.0954522088481
+            ],
+            [
+              81.1158492389529,
+              8.09534071789966
+            ],
+            [
+              81.1154320288266,
+              7.83907931355405
+            ],
+            [
+              80.7182113106405,
+              7.83935734156519
+            ],
+            [
+              80.7187815400547,
+              8.0954522088481
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 36,
+        "sheet_name": "ELAHERA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tt379mh1990%2Ftt379mh1990_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7182113106405,
+              7.83935734156519
+            ],
+            [
+              81.1154320288266,
+              7.83907931355405
+            ],
+            [
+              81.1156044250645,
+              7.58286226634219
+            ],
+            [
+              80.7185153944459,
+              7.58310723139224
+            ],
+            [
+              80.7182113106405,
+              7.83935734156519
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 46,
+        "sheet_name": "GAMPAHA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/td632hj9975%2Ftd632hj9975_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.925560118392,
+              7.32623414648084
+            ],
+            [
+              80.3223027871132,
+              7.32721093143655
+            ],
+            [
+              80.322416082086,
+              7.07142208411395
+            ],
+            [
+              79.9262441678331,
+              7.07016190309939
+            ],
+            [
+              79.925560118392,
+              7.32623414648084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 48,
+        "sheet_name": "HANGURANKETA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1981",
+        "year": 1981,
+        "source_url": "https://stacks.stanford.edu/image/iiif/wc105yp7740%2Fwc105yp7740_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7187255283106,
+              7.32701830996247
+            ],
+            [
+              81.115083798306,
+              7.32660541837636
+            ],
+            [
+              81.1149178400872,
+              7.07080514535551
+            ],
+            [
+              80.7188536157757,
+              7.07135422766735
+            ],
+            [
+              80.7187255283106,
+              7.32701830996247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 53,
+        "sheet_name": "HATTON",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tq100vm7757%2Ftq100vm7757_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.322416082086,
+              7.07142208411395
+            ],
+            [
+              80.7188536157757,
+              7.07135422766735
+            ],
+            [
+              80.7187481359861,
+              6.81490939504037
+            ],
+            [
+              80.3226181163036,
+              6.81464961693171
+            ],
+            [
+              80.322416082086,
+              7.07142208411395
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 54,
+        "sheet_name": "NUWARA ELIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1978",
+        "year": 1978,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yr786hj7060%2Fyr786hj7060_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7188536157757,
+              7.07135422766735
+            ],
+            [
+              81.1149178400872,
+              7.07080514535551
+            ],
+            [
+              81.114857555827,
+              6.81479943934553
+            ],
+            [
+              80.7187481359861,
+              6.81490939504037
+            ],
+            [
+              80.7188536157757,
+              7.07135422766735
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 56,
+        "sheet_name": "WESTMINISTER ABBEY/ POTTUVIL",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/px717wy9259%2Fpx717wy9259_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.5109466195913,
+              7.07028846220472
+            ],
+            [
+              81.9074486606639,
+              7.06932754634881
+            ],
+            [
+              81.9064826116395,
+              6.81382335830179
+            ],
+            [
+              81.5106942148492,
+              6.8143529057028
+            ],
+            [
+              81.5109466195913,
+              7.07028846220472
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 58,
+        "sheet_name": "RATNAPURA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nk117cz7369%2Fnk117cz7369_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3226181163036,
+              6.81464961693171
+            ],
+            [
+              80.7187481359861,
+              6.81490939504037
+            ],
+            [
+              80.7183980528759,
+              6.55889060573049
+            ],
+            [
+              80.3230781999787,
+              6.55902980874632
+            ],
+            [
+              80.3226181163036,
+              6.81464961693171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 60,
+        "sheet_name": "BUTTALA",
+        "status": "provisional",
+        "source": "NLA",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "Revised 1947, reprinted 1968",
+        "year": 1968,
+        "source_url": "https://nla.gov.au/nla.obj-375021546/view"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.114857555827,
+              6.81479943934553
+            ],
+            [
+              81.5106942148492,
+              6.8143529057028
+            ],
+            [
+              81.510363048809,
+              6.55833006670523
+            ],
+            [
+              81.1143830719185,
+              6.55863399756881
+            ],
+            [
+              81.114857555827,
+              6.81479943934553
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 61,
+        "sheet_name": "PANAMA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nb457pq3445%2Fnb457pq3445_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.5106942148492,
+              6.8143529057028
+            ],
+            [
+              81.9064826116395,
+              6.81382335830179
+            ],
+            [
+              81.9061327274707,
+              6.55688260812671
+            ],
+            [
+              81.510363048809,
+              6.55833006670523
+            ],
+            [
+              81.5106942148492,
+              6.8143529057028
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 63,
+        "sheet_name": "RAKWANA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1966",
+        "year": 1966,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rk680hp9671%2Frk680hp9671_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3230781999787,
+              6.55902980874632
+            ],
+            [
+              80.7183980528759,
+              6.55889060573049
+            ],
+            [
+              80.7186827806165,
+              6.30266905404437
+            ],
+            [
+              80.323170016592,
+              6.30231641842696
+            ],
+            [
+              80.3230781999787,
+              6.55902980874632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 64,
+        "sheet_name": "TIMBOLKETIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/jm511wr3570%2Fjm511wr3570_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7183980528759,
+              6.55889060573049
+            ],
+            [
+              81.1143830719185,
+              6.55863399756881
+            ],
+            [
+              81.1144417355917,
+              6.3028284066281
+            ],
+            [
+              80.7186827806165,
+              6.30266905404437
+            ],
+            [
+              80.7183980528759,
+              6.55889060573049
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 65,
+        "sheet_name": "KATARAGAMA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tk959np9913%2Ftk959np9913_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1143830719185,
+              6.55863399756881
+            ],
+            [
+              81.510363048809,
+              6.55833006670523
+            ],
+            [
+              81.5097957374173,
+              6.3025146811645
+            ],
+            [
+              81.1144417355917,
+              6.3028284066281
+            ],
+            [
+              81.1143830719185,
+              6.55863399756881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 1,
+        "sheet_name": "JAFFNA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bq958yy6185%2Fbq958yy6185_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.7203454546026,
+              9.8871778458837
+            ],
+            [
+              80.1196059113074,
+              9.88770765275765
+            ],
+            [
+              80.1200538307306,
+              9.63162840744437
+            ],
+            [
+              79.7211618840292,
+              9.63056589056554
+            ],
+            [
+              79.7203454546026,
+              9.8871778458837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 2,
+        "sheet_name": "POINT PEDRO",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1963",
+        "year": 1963,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mx695vw4913%2Fmx695vw4913_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.1196059113074,
+              9.88770765275765
+            ],
+            [
+              80.5189177413446,
+              9.88823926157615
+            ],
+            [
+              80.5189786393741,
+              9.63222987289858
+            ],
+            [
+              80.1200538307306,
+              9.63162840744437
+            ],
+            [
+              80.1196059113074,
+              9.88770765275765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 8,
+        "sheet_name": "MULLAITTIVU",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mb365ds5200%2Fmb365ds5200_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7187954401597,
+              9.37615775803752
+            ],
+            [
+              80.9196669780643,
+              9.37976988149539
+            ],
+            [
+              80.9178044078749,
+              9.12043519967057
+            ],
+            [
+              80.7183104540773,
+              9.12046155806141
+            ],
+            [
+              80.7187954401597,
+              9.37615775803752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 15,
+        "sheet_name": "PADAWIYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xw711rv6443%2Fxw711rv6443_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7186657736183,
+              8.86390699880913
+            ],
+            [
+              81.1163863167021,
+              8.86365208558563
+            ],
+            [
+              81.116310353339,
+              8.60751267949321
+            ],
+            [
+              80.7183813092831,
+              8.60790688054194
+            ],
+            [
+              80.7186657736183,
+              8.86390699880913
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 21,
+        "sheet_name": "TRINCOMALEE",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1981",
+        "year": 1981,
+        "source_url": "https://stacks.stanford.edu/image/iiif/vr371zw3077%2Fvr371zw3077_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.116310353339,
+              8.60751267949321
+            ],
+            [
+              81.5137230661977,
+              8.60765788980988
+            ],
+            [
+              81.5136702963381,
+              8.35201647736369
+            ],
+            [
+              81.1158395131642,
+              8.35198066786456
+            ],
+            [
+              81.116310353339,
+              8.60751267949321
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 27,
+        "sheet_name": "PUTTALAM",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kb493bb5639%2Fkb493bb5639_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.5264076721943,
+              8.09326835432575
+            ],
+            [
+              79.9245643357504,
+              8.09465371127745
+            ],
+            [
+              79.9242083753148,
+              7.83858397550084
+            ],
+            [
+              79.5278270910384,
+              7.83812455936446
+            ],
+            [
+              79.5264076721943,
+              8.09326835432575
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 33,
+        "sheet_name": "BATTULU OYA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qd877wd3327%2Fqd877wd3327_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.7260114430679,
+              7.83840088448432
+            ],
+            [
+              79.9242083753148,
+              7.83858397550084
+            ],
+            [
+              79.9250176937504,
+              7.58219438697916
+            ],
+            [
+              79.7265122024545,
+              7.58169038538476
+            ],
+            [
+              79.7260114430679,
+              7.83840088448432
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 39,
+        "sheet_name": "CHILAW",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1975",
+        "year": 1975,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bt528dk4941%2Fbt528dk4941_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.7265122024545,
+              7.58169038538476
+            ],
+            [
+              79.9250176937504,
+              7.58219438697916
+            ],
+            [
+              79.925560118392,
+              7.32623414648084
+            ],
+            [
+              79.727386706759,
+              7.32613032016801
+            ],
+            [
+              79.7265122024545,
+              7.58169038538476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 45,
+        "sheet_name": "NEGOMBO",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1965",
+        "year": 1965,
+        "source_url": "https://stacks.stanford.edu/image/iiif/jt776zm6615%2Fjt776zm6615_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.727386706759,
+              7.32613032016801
+            ],
+            [
+              79.925560118392,
+              7.32623414648084
+            ],
+            [
+              79.9262441678331,
+              7.07016190309939
+            ],
+            [
+              79.7278983214147,
+              7.07014826175151
+            ],
+            [
+              79.727386706759,
+              7.32613032016801
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 51,
+        "sheet_name": "COLOMBO",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bq673hn4476%2Fbq673hn4476_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.7278983214147,
+              7.07014826175151
+            ],
+            [
+              79.9262441678331,
+              7.07016190309939
+            ],
+            [
+              79.9269311655584,
+              6.81414635068427
+            ],
+            [
+              79.7282863604606,
+              6.81363643803139
+            ],
+            [
+              79.7278983214147,
+              7.07014826175151
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 52,
+        "sheet_name": "AVISSAWELLA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xt268pz2864%2Fxt268pz2864_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9262441678331,
+              7.07016190309939
+            ],
+            [
+              80.322416082086,
+              7.07142208411395
+            ],
+            [
+              80.3226181163036,
+              6.81464961693171
+            ],
+            [
+              79.9269311655584,
+              6.81414635068427
+            ],
+            [
+              79.9262441678331,
+              7.07016190309939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 24,
+        "sheet_name": "ANURADHAPURA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1977",
+        "year": 1977,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kh620ss9988%2Fkh620ss9988_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3213840961026,
+              8.35139430837326
+            ],
+            [
+              80.7185188225164,
+              8.35219922722132
+            ],
+            [
+              80.7187815400547,
+              8.0954522088481
+            ],
+            [
+              80.3209698901939,
+              8.09558018384226
+            ],
+            [
+              80.3213840961026,
+              8.35139430837326
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 31,
+        "sheet_name": "VAKANERI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kp440xv7624%2Fkp440xv7624_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1158492389529,
+              8.09534071789966
+            ],
+            [
+              81.5127392134645,
+              8.09439819953189
+            ],
+            [
+              81.5127905796764,
+              7.83874094425739
+            ],
+            [
+              81.1154320288266,
+              7.83907931355405
+            ],
+            [
+              81.1158492389529,
+              8.09534071789966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 38,
+        "sheet_name": "BATTICALOA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qd414yk8961%2Fqd414yk8961_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.5127905796764,
+              7.83874094425739
+            ],
+            [
+              81.9093587475694,
+              7.83922411340128
+            ],
+            [
+              81.908676262222,
+              7.58224533501571
+            ],
+            [
+              81.5119331099194,
+              7.58254376306389
+            ],
+            [
+              81.5127905796764,
+              7.83874094425739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 41,
+        "sheet_name": "KURUNEGALA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1965",
+        "year": 1965,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kp857nm2015%2Fkp857nm2015_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3222593451528,
+              7.58275382686125
+            ],
+            [
+              80.7185153944459,
+              7.58310723139224
+            ],
+            [
+              80.7187255283106,
+              7.32701830996247
+            ],
+            [
+              80.3223027871132,
+              7.32721093143655
+            ],
+            [
+              80.3222593451528,
+              7.58275382686125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 42,
+        "sheet_name": "RANGALA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rj636df6586%2Frj636df6586_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7185153944459,
+              7.58310723139224
+            ],
+            [
+              81.1156044250645,
+              7.58286226634219
+            ],
+            [
+              81.115083798306,
+              7.32660541837636
+            ],
+            [
+              80.7187255283106,
+              7.32701830996247
+            ],
+            [
+              80.7185153944459,
+              7.58310723139224
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 44,
+        "sheet_name": "KALMUNAI",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/hn989xy8393%2Fhn989xy8393_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.5119331099194,
+              7.58254376306389
+            ],
+            [
+              81.908676262222,
+              7.58224533501571
+            ],
+            [
+              81.9083064221592,
+              7.32642217904847
+            ],
+            [
+              81.5117960862472,
+              7.32681733291159
+            ],
+            [
+              81.5119331099194,
+              7.58254376306389
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 49,
+        "sheet_name": "NILGALA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fb172zd6445%2Ffb172zd6445_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.115083798306,
+              7.32660541837636
+            ],
+            [
+              81.5117960862472,
+              7.32681733291159
+            ],
+            [
+              81.5109466195913,
+              7.07028846220472
+            ],
+            [
+              81.1149178400872,
+              7.07080514535551
+            ],
+            [
+              81.115083798306,
+              7.32660541837636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 50,
+        "sheet_name": "TIRRUKKOVIL",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mb139zy6517%2Fmb139zy6517_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.5117960862472,
+              7.32681733291159
+            ],
+            [
+              81.9083064221592,
+              7.32642217904847
+            ],
+            [
+              81.9074486606639,
+              7.06932754634881
+            ],
+            [
+              81.5109466195913,
+              7.07028846220472
+            ],
+            [
+              81.5117960862472,
+              7.32681733291159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 55,
+        "sheet_name": "PASSARA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zh570xy3127%2Fzh570xy3127_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1149178400872,
+              7.07080514535551
+            ],
+            [
+              81.5109466195913,
+              7.07028846220472
+            ],
+            [
+              81.5106942148492,
+              6.8143529057028
+            ],
+            [
+              81.114857555827,
+              6.81479943934553
+            ],
+            [
+              81.1149178400872,
+              7.07080514535551
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 59,
+        "sheet_name": "HAPUTALE",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ym004qb2130%2Fym004qb2130_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7187481359861,
+              6.81490939504037
+            ],
+            [
+              81.114857555827,
+              6.81479943934553
+            ],
+            [
+              81.1143830719185,
+              6.55863399756881
+            ],
+            [
+              80.7183980528759,
+              6.55889060573049
+            ],
+            [
+              80.7187481359861,
+              6.81490939504037
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 66,
+        "sheet_name": "YALA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "One inconsistent longitude mark was excluded; check it and the weak exposed-corner prior.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tw961kr3559%2Ftw961kr3559_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.510363048809,
+              6.55833006670523
+            ],
+            [
+              81.9061327274707,
+              6.55688260812671
+            ],
+            [
+              81.9053500850759,
+              6.30098568678178
+            ],
+            [
+              81.5097957374173,
+              6.3025146811645
+            ],
+            [
+              81.510363048809,
+              6.55833006670523
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 68,
+        "sheet_name": "MORAWAKA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fp546fv3829%2Ffp546fv3829_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.323170016592,
+              6.30231641842696
+            ],
+            [
+              80.7186827806165,
+              6.30266905404437
+            ],
+            [
+              80.7199505170197,
+              6.04650014555842
+            ],
+            [
+              80.3244390072682,
+              6.04589821298141
+            ],
+            [
+              80.323170016592,
+              6.30231641842696
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 69,
+        "sheet_name": "AMBALANTOTA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rt271wf1199%2Frt271wf1199_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.7186827806165,
+              6.30266905404437
+            ],
+            [
+              81.1144417355917,
+              6.3028284066281
+            ],
+            [
+              81.1141693059311,
+              6.04670642804927
+            ],
+            [
+              80.7199505170197,
+              6.04650014555842
+            ],
+            [
+              80.7186827806165,
+              6.30266905404437
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 70,
+        "sheet_name": "HAMBANTOTA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "joint projective fit with shared frame nodes",
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ms268ny6398%2Fms268ny6398_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.1144417355917,
+              6.3028284066281
+            ],
+            [
+              81.5097957374173,
+              6.3025146811645
+            ],
+            [
+              81.5094367199996,
+              6.04580108104763
+            ],
+            [
+              81.1141693059311,
+              6.04670642804927
+            ],
+            [
+              81.1144417355917,
+              6.3028284066281
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 32,
+        "sheet_name": "KALKUDAH",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "independent fit; provisional display cutline",
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/st624vf2067%2Fst624vf2067_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.3140762660065,
+              8.09489756386788
+            ],
+            [
+              81.7114366970244,
+              8.09417636672717
+            ],
+            [
+              81.7108539391577,
+              7.83853469959876
+            ],
+            [
+              81.3137398855382,
+              7.83923283668765
+            ],
+            [
+              81.3140762660065,
+              8.09489756386788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 57,
+        "sheet_name": "PANADURA & HORANA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "independent fit; provisional display cutline",
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1979",
+        "year": 1979,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kj675km5008%2Fkj675km5008_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8635326828706,
+              6.81473074536572
+            ],
+            [
+              80.3226627409512,
+              6.81537573902092
+            ],
+            [
+              80.3228972779642,
+              6.55835564928277
+            ],
+            [
+              79.864006962561,
+              6.55773519160289
+            ],
+            [
+              79.8635326828706,
+              6.81473074536572
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 71,
+        "sheet_name": "GAILLE",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "independent fit; provisional display cutline",
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pq472xh5119%2Fpq472xh5119_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.1258609445792,
+              6.17477243942941
+            ],
+            [
+              80.5217885941346,
+              6.17518499884389
+            ],
+            [
+              80.5207778098759,
+              5.91790525000435
+            ],
+            [
+              80.1261433008213,
+              5.91764216990318
+            ],
+            [
+              80.1258609445792,
+              6.17477243942941
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": 72,
+        "sheet_name": "MATARA",
+        "status": "provisional",
+        "source": "Stanford",
+        "method": "independent fit; provisional display cutline",
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rj775jr5905%2Frj775jr5905_00_0001/info.json"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.5205612526864,
+              6.17452202144336
+            ],
+            [
+              80.9168911586845,
+              6.1745614724468
+            ],
+            [
+              80.9168228399998,
+              5.91824408793896
+            ],
+            [
+              80.5206794375338,
+              5.91820628631952
+            ],
+            [
+              80.5205612526864,
+              6.17452202144336
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

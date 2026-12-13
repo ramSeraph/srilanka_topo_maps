@@ -13,7 +13,8 @@
         "source_url": "https://nla.gov.au/nla.obj-375021402/view",
         "status": "provisional",
         "method": "Bilinear fit to printed Kandawala graticule bands",
-        "limitations": "Tourist edition with its own footprint. Check interior alignment independently."
+        "limitations": "Tourist edition with its own footprint. Check interior alignment independently.",
+        "year": 1949
       },
       "geometry": {
         "type": "Polygon",
@@ -51,7 +52,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yd245wf2303%2Fyd245wf2303_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -89,7 +93,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/cw616rm6060%2Fcw616rm6060_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -127,7 +134,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pv041sc9973%2Fpv041sc9973_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -165,7 +175,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/sx785ck8371%2Fsx785ck8371_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -203,7 +216,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pw567zk8972%2Fpw567zk8972_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -241,7 +257,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pj997nv1139%2Fpj997nv1139_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -279,7 +298,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yj977fd7401%2Fyj977fd7401_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -317,7 +339,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nn538rm2385%2Fnn538rm2385_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -355,7 +380,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/vm349rx1890%2Fvm349rx1890_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -393,7 +421,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mz540xf7863%2Fmz540xf7863_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -431,7 +462,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xh646xq1754%2Fxh646xq1754_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -469,7 +503,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nn642cn4054%2Fnn642cn4054_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -507,7 +544,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/wf914cn2728%2Fwf914cn2728_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -545,7 +585,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1977",
+        "year": 1977,
+        "source_url": "https://stacks.stanford.edu/image/iiif/hs465fz2865%2Fhs465fz2865_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -583,7 +626,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nf671kh0818%2Fnf671kh0818_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -621,7 +667,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1975",
+        "year": 1975,
+        "source_url": "https://stacks.stanford.edu/image/iiif/dk557pt9233%2Fdk557pt9233_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -659,7 +708,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pd852yx8252%2Fpd852yx8252_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -697,7 +749,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kj489nz7768%2Fkj489nz7768_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -735,7 +790,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1978",
+        "year": 1978,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zt779yc3527%2Fzt779yc3527_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -773,7 +831,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1976",
+        "year": 1976,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yp210sg3749%2Fyp210sg3749_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -811,7 +872,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yn872vs4149%2Fyn872vs4149_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -849,7 +913,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tk392pm0152%2Ftk392pm0152_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -887,7 +954,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fd967gs8249%2Ffd967gs8249_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -925,7 +995,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ym489jg7736%2Fym489jg7736_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -963,7 +1036,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qw852bh2137%2Fqw852bh2137_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1001,7 +1077,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zk233rn9906%2Fzk233rn9906_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1039,7 +1118,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1976",
+        "year": 1976,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rb966vq4462%2Frb966vq4462_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1077,7 +1159,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tt379mh1990%2Ftt379mh1990_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1115,7 +1200,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/td632hj9975%2Ftd632hj9975_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1153,7 +1241,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1981",
+        "year": 1981,
+        "source_url": "https://stacks.stanford.edu/image/iiif/wc105yp7740%2Fwc105yp7740_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1191,7 +1282,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tq100vm7757%2Ftq100vm7757_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1229,7 +1323,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1978",
+        "year": 1978,
+        "source_url": "https://stacks.stanford.edu/image/iiif/yr786hj7060%2Fyr786hj7060_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1267,7 +1364,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1968",
+        "year": 1968,
+        "source_url": "https://stacks.stanford.edu/image/iiif/px717wy9259%2Fpx717wy9259_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1305,7 +1405,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nk117cz7369%2Fnk117cz7369_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1343,7 +1446,10 @@
         "status": "provisional",
         "source": "NLA",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "Revised 1947, reprinted 1968",
+        "year": 1968,
+        "source_url": "https://nla.gov.au/nla.obj-375021546/view"
       },
       "geometry": {
         "type": "Polygon",
@@ -1381,7 +1487,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/nb457pq3445%2Fnb457pq3445_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1419,7 +1528,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1966",
+        "year": 1966,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rk680hp9671%2Frk680hp9671_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1457,7 +1569,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/jm511wr3570%2Fjm511wr3570_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1495,7 +1610,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tk959np9913%2Ftk959np9913_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1533,7 +1651,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bq958yy6185%2Fbq958yy6185_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1571,7 +1692,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1963",
+        "year": 1963,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mx695vw4913%2Fmx695vw4913_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1609,7 +1733,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mb365ds5200%2Fmb365ds5200_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1647,7 +1774,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xw711rv6443%2Fxw711rv6443_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1685,7 +1815,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1981",
+        "year": 1981,
+        "source_url": "https://stacks.stanford.edu/image/iiif/vr371zw3077%2Fvr371zw3077_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1723,7 +1856,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification."
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kb493bb5639%2Fkb493bb5639_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1761,7 +1897,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qd877wd3327%2Fqd877wd3327_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1799,7 +1938,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1975",
+        "year": 1975,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bt528dk4941%2Fbt528dk4941_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1837,7 +1979,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1965",
+        "year": 1965,
+        "source_url": "https://stacks.stanford.edu/image/iiif/jt776zm6615%2Fjt776zm6615_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1875,7 +2020,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/bq673hn4476%2Fbq673hn4476_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1913,7 +2061,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/xt268pz2864%2Fxt268pz2864_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1951,7 +2102,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1977",
+        "year": 1977,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kh620ss9988%2Fkh620ss9988_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -1989,7 +2143,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation."
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kp440xv7624%2Fkp440xv7624_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2027,7 +2184,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/qd414yk8961%2Fqd414yk8961_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2065,7 +2225,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification."
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1965",
+        "year": 1965,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kp857nm2015%2Fkp857nm2015_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2103,7 +2266,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1973",
+        "year": 1973,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rj636df6586%2Frj636df6586_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2141,7 +2307,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/hn989xy8393%2Fhn989xy8393_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2179,7 +2348,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification."
+        "limitations": "Only longitude marks were measured; latitude placement depends on neighboring frames and requires independent verification.",
+        "edition": "1969",
+        "year": 1969,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fb172zd6445%2Ffb172zd6445_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2217,7 +2389,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/mb139zy6517%2Fmb139zy6517_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2255,7 +2430,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation."
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/zh570xy3127%2Fzh570xy3127_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2293,7 +2471,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ym004qb2130%2Fym004qb2130_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2331,7 +2512,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "One inconsistent longitude mark was excluded; check it and the weak exposed-corner prior."
+        "limitations": "One inconsistent longitude mark was excluded; check it and the weak exposed-corner prior.",
+        "edition": "1971",
+        "year": 1971,
+        "source_url": "https://stacks.stanford.edu/image/iiif/tw961kr3559%2Ftw961kr3559_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2369,7 +2553,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation."
+        "limitations": "Graticule bands were measured in both axes; placement remains provisional and needs independent image validation.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/fp546fv3829%2Ffp546fv3829_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2407,7 +2594,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rt271wf1199%2Frt271wf1199_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2445,7 +2635,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "joint projective fit with shared frame nodes",
-        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment."
+        "limitations": "Controls, frame corners and some rectangular priors are provisional. Continuity is imposed and does not verify content alignment.",
+        "edition": "1967",
+        "year": 1967,
+        "source_url": "https://stacks.stanford.edu/image/iiif/ms268ny6398%2Fms268ny6398_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2483,7 +2676,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "independent fit; provisional display cutline",
-        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline."
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1970",
+        "year": 1970,
+        "source_url": "https://stacks.stanford.edu/image/iiif/st624vf2067%2Fst624vf2067_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2521,7 +2717,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "independent fit; provisional display cutline",
-        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline."
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1979",
+        "year": 1979,
+        "source_url": "https://stacks.stanford.edu/image/iiif/kj675km5008%2Fkj675km5008_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2559,7 +2758,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "independent fit; provisional display cutline",
-        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline."
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1972",
+        "year": 1972,
+        "source_url": "https://stacks.stanford.edu/image/iiif/pq472xh5119%2Fpq472xh5119_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",
@@ -2597,7 +2799,10 @@
         "status": "provisional",
         "source": "Stanford",
         "method": "independent fit; provisional display cutline",
-        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline."
+        "limitations": "Independent frame; source footprint overlaps other scans, and the displayed image uses a provisional cutline.",
+        "edition": "1974",
+        "year": 1974,
+        "source_url": "https://stacks.stanford.edu/image/iiif/rj775jr5905%2Frj775jr5905_00_0001/info.json"
       },
       "geometry": {
         "type": "Polygon",

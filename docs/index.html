@@ -73,7 +73,7 @@
       const link = document.createElement('a');
       link.style.display = 'block';
       link.href = './catalogue/#sheet-' + sheet.sheet_id;
-      link.textContent = [typeof sheet.sheet_id === 'number' ? sheet.sheet_id : '', sheet.sheet_name, sheet.source].filter(Boolean).join(' · ');
+      link.textContent = [typeof sheet.sheet_id === 'number' ? sheet.sheet_id : '', sheet.sheet_name, sheet.year, sheet.source].filter(Boolean).join(' · ');
       links.append(link);
     }
     new maplibregl.Popup().setLngLat(e.lngLat).setDOMContent(links).addTo(map);
