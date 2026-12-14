@@ -81,7 +81,7 @@
         protocol.add(reader);
         source = {url:'pmtiles://' + customArchive};
       } else {
-        const response = await fetch(tileJSON);
+        const response = await fetch(tileJSON, {cache:'no-cache'});
         if (!response.ok) throw new Error('TileJSON returned ' + response.status);
         const {tiles, bounds, minzoom, maxzoom} = await response.json();
         source = {tiles, bounds, minzoom, maxzoom};
