@@ -1,7 +1,7 @@
 # Sri Lanka 1:63k
 
 - Scale: 1:63,360
-- Coverage: Sri Lanka, 68 of 72 standard sheets plus Kandy and District
+- Coverage: Sri Lanka, 69 of 72 standard sheets
 - [Demo](https://ramseraph.github.io/srilanka_topo_maps/)
 - [Original Sheets](https://github.com/ramSeraph/srilanka_topo_maps/releases/tag/63k-orig)
 - [Georeferenced Sheets](https://github.com/ramSeraph/srilanka_topo_maps/releases/tag/63k-georef)
