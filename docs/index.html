@@ -87,7 +87,7 @@
         source = {tiles, bounds, minzoom, maxzoom};
       }
       map.addSource('scans', {type:'raster', tileSize:256, ...source,
-        attribution:'Scans: Stanford University Libraries, National Library of Australia, and ISRIC at Wageningen University &amp; Research'});
+        attribution:'Scans: Stanford University Libraries, National Library of Australia, ISRIC at Wageningen University &amp; Research, and Tohoku University Gaihozu Digital Archives'});
       map.addLayer({id:'scans', type:'raster', source:'scans', paint:{'raster-opacity':Number(opacity.value)}}, 'sheet-fill');
       opacity.disabled = false;
     } catch (error) {
