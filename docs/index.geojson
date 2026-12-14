@@ -1056,6 +1056,47 @@
     {
       "type": "Feature",
       "properties": {
+        "sheet_id": "kandy-district",
+        "sheet_name": "Kandy and District",
+        "source": "NLA",
+        "edition": "Second edition 1948, printed 1949",
+        "source_url": "https://nla.gov.au/nla.obj-375021402/view",
+        "status": "provisional",
+        "method": "Bilinear fit to printed Kandawala graticule bands",
+        "limitations": "Tourist edition with its own footprint. Check interior alignment independently.",
+        "year": 1949
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.47797978945074,
+              7.407501014581397
+            ],
+            [
+              80.87443525923824,
+              7.407470725796627
+            ],
+            [
+              80.87431371303201,
+              7.150913905719237
+            ],
+            [
+              80.47830804809875,
+              7.1510072790558326
+            ],
+            [
+              80.47797978945074,
+              7.407501014581397
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "sheet_id": 4,
         "sheet_name": "POONERYN",
         "status": "provisional",
