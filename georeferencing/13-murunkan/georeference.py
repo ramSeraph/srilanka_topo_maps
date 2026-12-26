@@ -1,7 +1,8 @@
-"""Rebuild the Murunkan COG from the released JPEG and the previous rectangular COG.
+"""Rebuild the Murunkan coastal extension from the released JPEG.
 
-Run georeference.py SOURCE_JPEG RECTANGULAR_COG OUTPUT_COG FOOTPRINT_JSON.
-The rectangular COG supplies the established 5 m mosaic grid and interior pixels.
+Run georeference.py SOURCE_JPEG REFERENCE_COG OUTPUT_COG FOOTPRINT_JSON.
+The reference COG supplies the established 5 m mosaic grid and interior pixels.
+It may already contain a smaller coastal extension.
 The coastal addition uses the same projective fit in Kandawala / Sri Lanka Grid.
 """
 import argparse
@@ -103,8 +104,8 @@ def build(source, previous, output, footprint):
         if overlap.sum()<10000 or np.median(difference)>6 or difference.mean()>13:
             raise ValueError(f"Coastal strip misregistered: mean RGB error {difference.mean():.2f}")
         added_count = int(((old_pixels[3]==0)&(added[3]>0)).sum())
-        if added_count < 100000:
-            raise ValueError("Coastal addition unexpectedly small.")
+        if np.count_nonzero(added[3]) < 100000:
+            raise ValueError("Rendered coastal strip unexpectedly small.")
         # Keep the existing raster samples on the established frame.
         keep = (old_pixels[3] >= added[3]) & (old_pixels[3] > 0)
         added[:,keep] = old_pixels[:,keep]
